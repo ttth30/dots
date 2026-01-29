@@ -1,0 +1,53 @@
+HYPRLAND CHEAT SHEET
+═══════════════════════════════════════════════════════════
+
+CORE APPS
+Super alone                  → App menu
+Super + Enter                → Terminal
+Super + Alt + Enter          → Browser
+Super + Alt + Right Shift    → File manager
+Super + Shift + M            → Music player
+Ctrl + Alt + C               → Clipboard manager
+
+WINDOW CONTROL
+Super + Backspace            → Close window
+Super + V                    → Toggle floating
+Super + F                    → Normal fullscreen (respects bars)
+Super + Shift + F            → True fullscreen (covers everything)
+Super + C                    → Instantly center window
+Hold Super + C               → Resize+center perfectly (50%×50%)
+Super + P                    → Pseudotile window
+Super + J                    → Toggle split direction (vert ↔ horiz)
+
+SCRATCHPAD
+Super + -                    → Show/hide magic scratchpad
+Super + Shift + -            → Send window to scratchpad
+
+WORKSPACES
+Super + 1–0                  → Switch to workspace 1–10
+Super + Shift + 1–0          → Move window to workspace 1–10 (no focus follow)
+
+FOCUS & MOVE
+Super + ←→↑↓                 → Change focus
+Super + Shift + ←→↑↓         → Move window
+
+MOUSE
+Super + Mouse wheel up/down  → Previous / Next workspace
+Super + Left-drag            → Move window
+Super + Right-drag           → Resize window
+
+SCREENSHOT / RECORDING
+Super + Print                → Full screenshot
+Super + Shift + Print        → Area screenshot
+Super + R                    → Toggle screen recording
+
+MEDIA & HARDWARE (work on lock screen)
+Volume ↑ / ↓                 → Volume up / down
+Mute                         → Toggle mute
+Mic mute                     → Toggle microphone
+Brightness ↑ / ↓             → Brightness up / down
+Play/Pause, Next, Prev       → Media controls
+
+SYSTEM
+Super + L                    → Lock screen
+Super + Ctrl + Shift + R     → Reload Hyprland config
